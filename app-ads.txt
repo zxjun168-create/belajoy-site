@@ -8616,3 +8616,4 @@ smartadserver.com, 4284, RESELLER
 33across.com, 0010b00002Xbn7QAAR, RESELLER, bbea06d9c4d2853c
 vungle.com, 6b2f53d274d57cdbf81e810d, DIRECT, c107d686becd2d77
 liftoff.ai, 6b2f53d274d57cdbf81e810d, DIRECT, c107d686becd2d77
+pangleglobal.com, 5049116, DIRECT
